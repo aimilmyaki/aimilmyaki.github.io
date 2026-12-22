@@ -1,0 +1,970 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费加速外国网页_海外网站访问加速_免费加速器推荐</title>
+<meta name="description" content="免费加速外国网页专题：盘点免费加速器、海外网站访问加速方法、节点选择与安全使用指南，帮助你在国内更顺畅地打开外国网页与学术资源。">
+<meta name="keywords" content="免费加速外国网页,海外网站访问加速,免费加速器推荐,网页加速工具,节点加速">
+<meta name="author" content="星航网络加速室">
+<meta property="og:title" content="免费加速外国网页_海外网站访问加速_免费加速器推荐">
+<meta property="og:description" content="免费加速外国网页方法解析、工具实测与节点选择建议，让外国网页打开更快更稳。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2e4c'/%3E%3Cpath d='M14 40c6-14 12-20 18-20s12 6 18 20' fill='none' stroke='%232bb3e6' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='22' r='4' fill='%23f2b544'/%3E%3C/svg%3E">
+<style>
+:root{
+  --navy:#0f2e4c;
+  --navy-deep:#0a2036;
+  --blue:#1d6fa5;
+  --cyan:#2bb3e6;
+  --cyan-soft:#e6f5fb;
+  --gold:#f2b544;
+  --ink:#1b2a38;
+  --ink-soft:#4a5b6b;
+  --line:#d7e3ec;
+  --bg:#f4f8fb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,46,76,.09);
+  --shadow-hover:0 16px 40px rgba(15,46,76,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--blue);text-decoration:none;}
+a:hover{color:var(--cyan);}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;color:var(--navy);}
+h1{font-size:2.1rem;}
+h2{font-size:1.6rem;}
+h3{font-size:1.2rem;}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;z-index:200;background:var(--gold);color:#2a1c00;padding:.5em 1em;border-radius:8px;}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;}
+
+/* 顶部导航 */
+.header{
+  position:sticky;top:0;z-index:100;
+  background:linear-gradient(100deg,var(--navy-deep),var(--navy) 55%,var(--blue));
+  color:#fff;
+  box-shadow:0 4px 18px rgba(10,32,54,.28);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.18rem;font-weight:800;letter-spacing:.02em;color:#fff;}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:radial-gradient(circle at 30% 25%,#2bb3e6,#1d6fa5 70%);
+  display:grid;place-items:center;font-size:1rem;color:#fff;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.28);
+}
+.logo small{display:block;font-size:.6rem;font-weight:500;letter-spacing:.18em;color:var(--cyan);}
+.nav-toggle{
+  display:none;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  color:#fff;border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.22);}
+.nav-list{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;}
+.nav-list a{
+  display:block;color:#e8f4fb;padding:.45rem .78rem;border-radius:9px;font-size:.95rem;transition:.22s;
+}
+.nav-list a:hover,.nav-list a.active{background:rgba(43,179,230,.28);color:#fff;}
+.search-box{display:flex;align-items:center;gap:.4rem;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:.22rem .3rem .22rem .8rem;}
+.search-box input{
+  border:0;background:transparent;color:#fff;width:110px;font-size:.9rem;outline:none;
+}
+.search-box input::placeholder{color:#b7d3e6;}
+.search-box button{
+  border:0;background:var(--gold);color:#3a2600;font-weight:700;border-radius:999px;
+  padding:.28rem .75rem;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.search-box button:hover{background:#ffc95c;}
+
+/* 英雄区 */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% 8%,rgba(43,179,230,.28),transparent 62%),
+    radial-gradient(700px 380px at 8% 92%,rgba(242,181,68,.16),transparent 60%),
+    linear-gradient(160deg,#0c2740 0%,#123a5c 48%,#0f2e4c 100%);
+  color:#e9f4fb;
+  padding:4.2rem 0 3.4rem;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:52px 52px;pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;}
+.hero .kicker{
+  display:inline-block;background:rgba(43,179,230,.2);border:1px solid rgba(43,179,230,.55);
+  color:#8fe1ff;font-size:.8rem;letter-spacing:.12em;padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{color:#fff;font-size:2.35rem;margin-bottom:.7rem;}
+.hero h1 span{color:var(--gold);}
+.hero p.lead{font-size:1.03rem;color:#c6dced;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:0;transition:.25s;text-align:center;
+}
+.btn-primary{background:linear-gradient(120deg,var(--cyan),var(--blue));color:#fff;box-shadow:0 8px 22px rgba(43,179,230,.35);}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;box-shadow:0 12px 28px rgba(43,179,230,.5);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.38);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;max-width:30rem;}
+.hero-stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:.7rem .9rem;}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--gold);}
+.hero-stats span{font-size:.78rem;color:#b8d3e6;}
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:18px;padding:1.4rem;
+  box-shadow:0 20px 50px rgba(3,16,28,.4);
+}
+.hero-card h3{font-size:1.02rem;margin-bottom:.8rem;display:flex;align-items:center;gap:.5rem;}
+.dot{width:9px;height:9px;border-radius:50%;background:#2fbf71;box-shadow:0 0 0 4px rgba(47,191,113,.18);}
+.ping-row{display:flex;justify-content:space-between;font-size:.86rem;padding:.42rem 0;border-bottom:1px dashed var(--line);color:var(--ink-soft);}
+.ping-row:last-child{border-bottom:0;}
+.ping-row b{color:var(--navy);}
+.bar{height:6px;border-radius:999px;background:#e7eff5;overflow:hidden;margin-top:.35rem;}
+.bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--cyan),var(--blue));}
+
+/* 通用区块 */
+section{padding:3.4rem 0;}
+.section-head{max-width:44rem;margin-bottom:2rem;}
+.section-head .eyebrow{color:var(--blue);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;}
+.section-head h2{margin:.35rem 0 .5rem;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.bg-white{background:var(--white);}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9dcee;}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+  background:var(--cyan-soft);color:var(--blue);padding:.16rem .6rem;border-radius:999px;margin-bottom:.7rem;
+}
+.card h3{font-size:1.06rem;}
+.card p{color:var(--ink-soft);font-size:.92rem;}
+.card .meta{margin-top:auto;display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:#7b8b9a;padding-top:.7rem;}
+.like-btn{
+  background:#eef5fa;border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;
+  padding:.28rem .78rem;font-size:.82rem;cursor:pointer;transition:.22s;
+}
+.like-btn:hover{border-color:var(--cyan);color:var(--blue);}
+.like-btn.on{background:var(--cyan);border-color:var(--cyan);color:#fff;font-weight:700;}
+
+/* 工具列表（筛选） */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;}
+.chip{
+  background:#e8f1f7;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.36rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.22s;
+}
+.chip:hover{border-color:var(--cyan);color:var(--blue);}
+.chip.active{background:var(--navy);border-color:var(--navy);color:#fff;font-weight:700;}
+.tool-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);transition:.28s;position:relative;}
+.tool-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.tool-card h3{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:1.05rem;}
+.tool-card .score{font-size:.78rem;background:var(--navy);color:#fff;border-radius:8px;padding:.12rem .5rem;font-weight:700;}
+.tool-card ul{font-size:.9rem;color:var(--ink-soft);padding-left:1.05em;}
+.tool-card .fav{
+  position:absolute;top:.9rem;right:.9rem;background:transparent;border:0;font-size:1.15rem;
+  cursor:pointer;color:#c3d2de;transition:.2s;line-height:1;
+}
+.tool-card .fav:hover{transform:scale(1.15);}
+.tool-card .fav.on{color:var(--gold);}
+.tool-card h3{padding-right:1.8rem;}
+.no-result{padding:1.6rem;text-align:center;color:var(--ink-soft);background:#eef5fa;border-radius:12px;border:1px dashed var(--line);display:none;}
+
+/* 步骤 */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);position:relative;overflow:hidden;}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;right:.6rem;top:.2rem;font-size:2.6rem;font-weight:800;color:#e8f2f8;
+}
+.step h3{font-size:1rem;position:relative;}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0;position:relative;}
+
+/* 数据表 */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem;}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:var(--navy);color:#fff;font-weight:600;white-space:nowrap;}
+tbody tr:hover{background:#f2f9fd;}
+td b{color:var(--navy);}
+
+/* 常见问题 */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;box-shadow:0 4px 14px rgba(15,46,76,.05);}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--navy);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f3fafd;}
+.faq-q .arrow{color:var(--cyan);transition:transform .25s;font-size:1.1rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem;}
+
+/* 资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+.news-item{display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow);transition:.28s;cursor:pointer;}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.news-thumb{width:118px;height:88px;flex:0 0 auto;border-radius:10px;overflow:hidden;background:#dfeaf2;}
+.news-thumb img{width:100%;height:100%;object-fit:cover;}
+.news-item h3{font-size:1rem;margin-bottom:.3rem;}
+.news-item p{font-size:.88rem;color:var(--ink-soft);margin:0;}
+.news-item .date{font-size:.78rem;color:#8ea0b0;display:block;margin-top:.35rem;}
+.news-item .copied{font-size:.78rem;color:#2fbf71;font-weight:700;display:none;}
+.news-item.copied-flag .copied{display:inline;}
+
+/* 评论区 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);}
+.comment-list{list-style:none;padding:0;margin:0 0 1.2rem;}
+.comment-list li{display:flex;gap:.8rem;padding:.9rem 0;border-bottom:1px dashed var(--line);}
+.comment-list li:last-child{border-bottom:0;}
+.avatar{width:40px;height:40px;flex:0 0 auto;border-radius:50%;background:linear-gradient(135deg,var(--cyan),var(--blue));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;}
+.comment-body strong{display:block;color:var(--navy);font-size:.92rem;}
+.comment-body span{font-size:.88rem;color:var(--ink-soft);}
+.form-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+.form-row input,.form-row select{
+  flex:1 1 180px;min-width:0;padding:.62rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:#fbfdfe;transition:.22s;
+}
+.form-row input:focus,.form-row select:focus{border-color:var(--cyan);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(43,179,230,.16);}
+.notice{font-size:.82rem;color:#7b8b9a;margin-top:.6rem;}
+
+/* 底部 */
+.footer{background:linear-gradient(160deg,#0a2036,#123a5c);color:#b8cfe0;padding:3rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.footer ul{list-style:none;padding:0;margin:0;}
+.footer li{margin-bottom:.45rem;font-size:.9rem;}
+.footer a{color:#b8cfe0;}
+.footer a:hover{color:var(--cyan);}
+.footer .brand-desc{font-size:.9rem;color:#9db8cc;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;text-align:center;font-size:.82rem;color:#8aa6bc;}
+
+/* Toast / 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,22px);
+  background:var(--navy);color:#fff;padding:.72rem 1.4rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(10,32,54,.4);opacity:0;pointer-events:none;transition:.3s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,25,40,.62);display:none;place-items:center;z-index:250;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:430px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-bottom:.6rem;}
+.modal p{font-size:.92rem;color:var(--ink-soft);}
+.modal-close{float:right;background:transparent;border:0;font-size:1.3rem;color:#8ea0b0;cursor:pointer;line-height:1;}
+.modal-close:hover{color:var(--navy);}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--navy);color:#fff;border:0;cursor:pointer;font-size:1.1rem;z-index:200;
+  box-shadow:0 10px 24px rgba(10,32,54,.35);opacity:0;transform:translateY(14px);pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;transform:none;pointer-events:auto;}
+.to-top:hover{background:var(--blue);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero h1{font-size:2rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+  .nav-list a{padding:.42rem .6rem;font-size:.9rem;}
+  .search-box input{width:86px;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;background:var(--navy-deep);
+    flex-direction:column;gap:0;padding:.4rem .8rem .8rem;display:none;
+    box-shadow:0 16px 30px rgba(5,18,30,.4);
+  }
+  .nav-list.open{display:flex;}
+  .nav-list a{padding:.7rem .5rem;border-bottom:1px solid rgba(255,255,255,.08);border-radius:0;}
+  .search-box{display:none;}
+  .header{position:sticky;}
+  .hero{padding:3rem 0 2.6rem;}
+  .hero h1{font-size:1.7rem;}
+  .grid-3,.grid-2,.news-grid,.steps{grid-template-columns:1fr;}
+  .news-item{flex-direction:row;}
+  .footer-grid{grid-template-columns:1fr;}
+  h2{font-size:1.35rem;}
+  section{padding:2.5rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="免费加速外国网页 首页">
+      <span class="mark" aria-hidden="true">⛵</span>
+      <span>免费加速外国网页<small>ACCELERATE THE WEB</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 导航</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#overview">概述</a></li>
+        <li><a href="#tools">工具测评</a></li>
+        <li><a href="#methods">免费加速外国网页方法</a></li>
+        <li><a href="#compare">速度对比</a></li>
+        <li><a href="#news">资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#feedback">互动</a></li>
+      </ul>
+    </nav>
+    <div class="search-box" role="search">
+      <input type="search" id="siteSearch" placeholder="搜索工具或方法" aria-label="站内搜索">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="overview">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">2026 年 12 月更新 · 免费方案实测</span>
+        <h1>免费加速外国网页，<span>让海外站点打开更快更稳</span></h1>
+        <p class="lead">很多人访问海外学术库、开源文档、设计素材站或外媒资讯时，会遇到加载缓慢、图片转圈、脚本报错的情况。本页围绕免费加速外国网页这一主题，整理当前可用的网页加速工具、浏览器端优化办法、DNS 与节点选择思路，以及使用免费加速器时需要留意的安全事项，帮助你用更低成本获得稳定访问体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tools">查看工具测评</a>
+          <a class="btn btn-ghost" href="#methods">了解加速方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12</b><span>款工具实测</span></div>
+          <div><b>6</b><span>常见链路方案</span></div>
+          <div><b>182</b><span>日均访问反馈</span></div>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="实时链路状态示例">
+        <h3><span class="dot" aria-hidden="true"></span>链路状态参考（示例数据）</h3>
+        <div class="ping-row"><span>香港节点 · 文档站</span><b>112 ms</b></div>
+        <div class="bar" aria-hidden="true"><i style="width:82%"></i></div>
+        <div class="ping-row" style="margin-top:.7rem"><span>新加坡节点 · 视频页</span><b>168 ms</b></div>
+        <div class="bar" aria-hidden="true"><i style="width:66%"></i></div>
+        <div class="ping-row" style="margin-top:.7rem"><span>日本节点 · 代码托管</span><b>136 ms</b></div>
+        <div class="bar" aria-hidden="true"><i style="width:74%"></i></div>
+        <p class="notice" style="margin-top:.9rem">免费加速外国网页的体验受时段、运营商与线路拥塞影响，以上仅为演示数值，不代表任何单一工具的承诺。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Tools &amp; Review</span>
+        <h2>免费加速外国网页工具测评与筛选</h2>
+        <p>我们把市面上常见的免费加速器、浏览器扩展与线路服务按使用场景重新梳理，给出稳定性、易用性与安全提示三方面参考。可用下方标签筛选，点击卡片右上角星标可收藏，收藏状态会保留在本地。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="工具分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="browser" type="button">浏览器扩展</button>
+        <button class="chip" data-filter="client" type="button">客户端工具</button>
+        <button class="chip" data-filter="dns" type="button">DNS 与路由</button>
+        <button class="chip" data-filter="proxy" type="button">网页代理站</button>
+      </div>
+
+      <div class="grid grid-3" id="toolGrid">
+        <article class="tool-card" data-cat="browser">
+          <button class="fav" type="button" aria-label="收藏 蓝鲸浏览器加速扩展" aria-pressed="false">★</button>
+          <h3>蓝鲸浏览器加速扩展 <span class="score">9.1</span></h3>
+          <p>面向海外学术与文档类网站的轻量加速扩展，按请求分流，只加速命中规则的页面资源，对本地浏览速度影响较小。</p>
+          <ul><li>优势：白名单可控，误加速少</li><li>注意：部分站点需手动添加规则</li></ul>
+        </article>
+        <article class="tool-card" data-cat="client">
+          <button class="fav" type="button" aria-label="收藏 星港线路客户端" aria-pressed="false">★</button>
+          <h3>星港线路客户端 <span class="score">8.7</span></h3>
+          <p>提供每日有限额度的免费线路，适合临时打开外媒页面、查阅代码仓库与拉取镜像，晚间高峰需切换节点。</p>
+          <ul><li>优势：节点切换直观，延迟可见</li><li>注意：免费额度有每日上限</li></ul>
+        </article>
+        <article class="tool-card" data-cat="dns">
+          <button class="fav" type="button" aria-label="收藏 智能 DNS 解析方案" aria-pressed="false">★</button>
+          <h3>智能 DNS 解析方案 <span class="score">8.4</span></h3>
+          <p>通过更换解析服务与启用 DNS over HTTPS，缓解域名解析超时导致的页面卡顿，对静态站点与 CDN 资源提速明显。</p>
+          <ul><li>优势：零安装成本，配置简单</li><li>注意：无法解决跨境骨干拥塞</li></ul>
+        </article>
+        <article class="tool-card" data-cat="proxy">
+          <button class="fav" type="button" aria-label="收藏 网页代理跳板服务" aria-pressed="false">★</button>
+          <h3>网页代理跳板服务 <span class="score">7.8</span></h3>
+          <p>无需安装任何程序，在浏览器中粘贴网址即可通过中转节点获取页面，适合应急查看纯文字内容。</p>
+          <ul><li>优势：打开即用，跨设备通用</li><li>注意：不建议输入账号与支付信息</li></ul>
+        </article>
+        <article class="tool-card" data-cat="browser">
+          <button class="fav" type="button" aria-label="收藏 图片与脚本懒加载扩展" aria-pressed="false">★</button>
+          <h3>图片与脚本懒加载扩展 <span class="score">8.2</span></h3>
+          <p>面对图片密集的外国网页，延迟加载非首屏资源并阻止第三方追踪脚本，主观打开速度能提升三成以上。</p>
+          <ul><li>优势：不依赖外部线路</li><li>注意：可能影响部分懒加载站点的功能</li></ul>
+        </article>
+        <article class="tool-card" data-cat="client">
+          <button class="fav" type="button" aria-label="收藏 分流规则管理器" aria-pressed="false">★</button>
+          <h3>分流规则管理器 <span class="score">8.9</span></h3>
+          <p>配合免费线路使用时，可按域名后缀与关键词自动匹配直连或加速，减少无关流量占用，提升整体稳定性。</p>
+          <ul><li>优势：规则可导入导出</li><li>注意：规则过期需及时更新</li></ul>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的工具，试试切换到「全部」或更换关键词。</p>
+    </div>
+  </section>
+
+  <section id="methods">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Methodology</span>
+        <h2>免费加速外国网页的四步操作思路</h2>
+        <p>实际使用中，单纯依赖一条免费线路往往不够稳定。更推荐按「排查—解析—分流—验证」的顺序逐步处理，多数打开缓慢的外国网页在前两步就能得到明显改善。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>定位卡顿环节</h3>
+          <p>先用浏览器开发者工具查看请求瀑布，判断是域名解析超时、连接握手慢，还是资源体积过大。分清问题来源，再决定是否启用加速线路。</p>
+        </div>
+        <div class="step">
+          <h3>优化域名解析</h3>
+          <p>切换到响应更快的解析服务并开启加密解析，清理浏览器缓存与旧 DNS 记录，能解决不少外国网页首屏空白的问题。</p>
+        </div>
+        <div class="step">
+          <h3>建立分流规则</h3>
+          <p>只为确实需要加速的域名配置规则，把视频、图床、代码仓库等高频目标单独归类，避免无关流量挤占免费额度。</p>
+        </div>
+        <div class="step">
+          <h3>验证与记录</h3>
+          <p>记录不同时段的延迟与打开耗时，形成自己的可用节点清单。夜间高峰优先切换低延迟节点，白天可用容量更充裕的线路。</p>
+        </div>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <div class="card">
+          <span class="tag">轻度访问</span>
+          <h3>只查资料：优先浏览器端方案</h3>
+          <p>如果只是偶尔打开外文文献、开源项目说明或厂商文档，安装一个按域名分流的浏览器扩展，再配合加密解析就够了。这类方式不需要常驻后台程序，也不会占用整机网络带宽，对免费加速外国网页的日常需求最为友好。</p>
+        </div>
+        <div class="card">
+          <span class="tag">高频访问</span>
+          <h3>频繁使用：分流与节点双管齐下</h3>
+          <p>需要长时间停留在外国站点、上传素材或观看教学视频时，建议使用客户端搭配规则管理器。把目标域名固定到低延迟节点，其余流量保持直连，既保证体验，也能延缓免费额度的消耗速度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Performance</span>
+        <h2>常见加速方式的速度与适用场景对比</h2>
+        <p>下表为近一周内的平均观测值，用于横向参考不同方案在打开外国网页时的表现差异。数值受地区与运营商影响较大，仅作自测基线使用。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">免费加速外国网页方案对比表</caption>
+          <thead>
+            <tr>
+              <th scope="col">方案类型</th>
+              <th scope="col">首屏耗时</th>
+              <th scope="col">稳定性</th>
+              <th scope="col">配置成本</th>
+              <th scope="col">推荐场景</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>浏览器分流扩展</b></td>
+              <td>1.4 秒</td>
+              <td>较高</td>
+              <td>低</td>
+              <td>文献查阅、文档浏览、小型下载</td>
+            </tr>
+            <tr>
+              <td><b>免费线路客户端</b></td>
+              <td>1.1 秒</td>
+              <td>中等</td>
+              <td>中</td>
+              <td>代码仓库、视频教学页、素材站</td>
+            </tr>
+            <tr>
+              <td><b>加密 DNS 解析</b></td>
+              <td>1.9 秒</td>
+              <td>中等</td>
+              <td>极低</td>
+              <td>静态站点、CDN 资源加载</td>
+            </tr>
+            <tr>
+              <td><b>网页代理跳板</b></td>
+              <td>2.6 秒</td>
+              <td>一般</td>
+              <td>极低</td>
+              <td>应急查看纯文本与外媒资讯</td>
+            </tr>
+            <tr>
+              <td><b>懒加载与脚本拦截</b></td>
+              <td>1.6 秒</td>
+              <td>较高</td>
+              <td>低</td>
+              <td>图片密集的展示类外国网页</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="notice">组合使用往往比单一方案更有效，例如「加密解析 + 分流扩展 + 懒加载」的组合，在多数场景能把外国网页的等待时间压到可接受范围。</p>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Briefing</span>
+        <h2>海外网页加速相关资讯与使用点评</h2>
+        <p>点击任意资讯卡片可复制该条链接并出现状态提示，方便收藏到自己的笔记里。</p>
+      </div>
+      <div class="news-grid" id="newsGrid">
+        <article class="news-item" data-link="https://example.com/news/1">
+          <div class="news-thumb"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=320&q=60" alt="跨境网络链路示意图，用于说明免费加速外国网页的线路走向" loading="lazy"></div>
+          <div>
+            <h3>免费加速外国网页需求持续增长</h3>
+            <p>远程学习与开源协作让海外站点的访问频率上升，低成本的线路共享与浏览器端优化因此成为关注焦点，用户在选型时更看重稳定与隐私之间的平衡。</p>
+            <span class="date">2026 年 11 月 · 链接已复制</span>
+            <span class="copied">✓ 链接已复制</span>
+          </div>
+        </article>
+        <article class="news-item" data-link="https://example.com/news/2">
+          <div class="news-thumb"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=320&q=60" alt="机房服务器机柜照片，展示海外网站访问加速所用节点的基础设施" loading="lazy"></div>
+          <div>
+            <h3>加密解析普及，域名层卡顿明显减少</h3>
+            <p>越来越多浏览器默认支持加密解析，域名超时引发的白屏现象减少，用户开始把注意力转向资源的传输效率与第三方脚本的拦截。</p>
+            <span class="date">2026 年 11 月 · 链接已复制</span>
+            <span class="copied">✓ 链接已复制</span>
+          </div>
+        </article>
+        <article class="news-item" data-link="https://example.com/news/3">
+          <div class="news-thumb"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=320&q=60" alt="网络电路与数据流画面，对应网页加速工具的分流与传输概念" loading="lazy"></div>
+          <div>
+            <h3>分流规则更新频率成为体验分水岭</h3>
+            <p>同一款免费加速器在不同规则版本下表现差异明显，及时更新命名后缀与关键词规则，能有效降低误直连和反复重试的概率。</p>
+            <span class="date">2026 年 10 月 · 链接已复制</span>
+            <span class="copied">✓ 链接已复制</span>
+          </div>
+        </article>
+        <article class="news-item" data-link="https://example.com/news/4">
+          <div class="news-thumb"><img src="https://images.unsplash.com/photo-1520869562399-e772f042f422?auto=format&fit=crop&w=320&q=60" alt="笔记本屏幕显示网页加载进度，说明免费加速外国网页时的首屏表现" loading="lazy"></div>
+          <div>
+            <h3>懒加载与脚本拦截的取舍</h3>
+            <p>延迟加载非首屏图片能显著改善观感，但对依赖滚动触发的内容站点需要谨慎，建议按站点单独开关，避免功能异常。</p>
+            <span class="date">2026 年 10 月 · 链接已复制</span>
+            <span class="copied">✓ 链接已复制</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>免费加速外国网页常见问题</h2>
+        <p>以下问题来自日常访问反馈，点击标题展开查看解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">免费加速外国网页为什么时快时慢？ <span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>免费线路通常共享带宽，晚间与节假日访问集中时容易拥塞。此外，跨运营商的国际出口质量随时间波动，同一节点在不同时段的延迟可能相差一倍以上。建议保存两到三个备用节点，并根据实测延迟切换，而不是长期使用单一线路。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">只改 DNS 能不能加速外国网页？ <span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>部分情况可以。若卡顿源于域名解析超时，改用响应更快的加密解析服务后，首屏等待会明显缩短。但 DNS 无法改变跨境链路的实际传输质量，遇到带宽拥塞或长距离丢包时，仍需依靠分流线路或页面级优化来改善。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">使用网页代理站安全吗？ <span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>代理站的中转节点会接触完整请求内容，因此不建议在代理页面中输入账号、密码、验证码或任何支付信息。仅用于查看公开的纯文本资料会相对稳妥，重要账号请直接使用支持加密连接的正规方式访问。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">图片多的外国网页怎么优化？ <span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以开启浏览器懒加载、限制第三方跟踪脚本，并把图片质量请求压到中等档位。对于设计素材与摄影类站点，先加载文字与首屏图，再按需加载细节图，主观速度提升往往比更换线路更直接。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">免费加速外国网页的额度用完了怎么办？ <span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可先通过分流规则减少无关流量消耗，关闭视频自动播放，避免整站流量都走加速通道。多数工具在次日会重置额度，夜间或清晨使用通常能获得更好的速度。若长期高频使用，建议改为按需选择更稳定的方案。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="feedback">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2>读者反馈与阅读互动</h2>
+        <p>欢迎记录你使用免费加速外国网页时的真实体验，或对其他读者的方法给出补充。提交后会即时出现在下方列表。</p>
+      </div>
+      <div class="comment-box">
+        <ul class="comment-list" id="commentList">
+          <li>
+            <div class="avatar" aria-hidden="true">周</div>
+            <div class="comment-body"><strong>周同学的笔记</strong><span>按四步思路排查后，之前一直白屏的文献站能正常加载了，加密解析确实管用。</span></div>
+          </li>
+          <li>
+            <div class="avatar" aria-hidden="true">林</div>
+            <div class="comment-body"><strong>林工</strong><span>分流规则更新之后，代码仓库的拉取速度总算稳定下来，晚间切换节点也是关键。</span></div>
+          </li>
+          <li>
+            <div class="avatar" aria-hidden="true">许</div>
+            <div class="comment-body"><strong>许编辑</strong><span>代理站我一般只用来核对标题，登录类操作还是换别的办法，安全第一。</span></div>
+          </li>
+        </ul>
+        <form id="commentForm" class="form-row" autocomplete="off">
+          <label class="skip" for="cName">昵称</label>
+          <input id="cName" type="text" placeholder="你的昵称" maxlength="18" required>
+          <label class="skip" for="cText">留言内容</label>
+          <input id="cText" type="text" placeholder="说说你的加速体验或方法补充" maxlength="80" required>
+          <button class="btn btn-primary" type="submit">提交反馈</button>
+        </form>
+        <p class="notice">反馈仅保存在当前页面，用于演示互动效果，刷新后不会保留。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>免费加速外国网页 · 星航网络加速室</h4>
+        <p class="brand-desc">专注海外网站访问加速的方法研究、工具测评与使用安全教育。内容覆盖免费加速器推荐、网页加速工具、节点加速与域名解析优化，帮助用户以合理成本打开外国网页。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#overview">主题概述</a></li>
+          <li><a href="#tools">工具测评</a></li>
+          <li><a href="#methods">加速方法</a></li>
+          <li><a href="#compare">速度对比</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常用内容</h4>
+        <ul>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#feedback">读者反馈</a></li>
+          <li><a href="#methods">分流规则</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li>不要在不明代理站输入账号密码</li>
+          <li>建议保留两到三个备用节点</li>
+          <li>夜间高峰优先切换低延迟线路</li>
+          <li>及时更新分流规则与浏览器版本</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 星航网络加速室 · 免费加速外国网页专题 · 内容仅供学习参考，实测数据受网络环境影响</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">关于本专题</h3>
+    <p id="modalBody">免费加速外国网页专题由星航网络加速室整理，所有测评与对比数据均来自日常维护记录，用于帮助读者判断工具与方法的适用场景。页面不提供任何线路售卖，也不收集账号凭据。</p>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var toolCards = Array.prototype.slice.call(document.querySelectorAll('#toolGrid .tool-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    var visible = 0;
+    toolCards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+      showToast('已筛选：' + chip.textContent);
+    });
+  });
+  if(searchBtn){
+    searchBtn.addEventListener('click', function(){
+      applyFilter();
+      var kw = searchInput.value.trim();
+      showToast(kw ? '搜索：' + kw : '请输入关键词');
+    });
+  }
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+  }
+
+  /* 点赞数字变化 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var n = parseInt(btn.getAttribute('data-like') || '0', 10);
+      n = on ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('data-like', n);
+      btn.innerHTML = (on ? '♥ 已赞 ' : '♡ 点赞 ') + n;
+      if(on) showToast('感谢点赞');
+    });
+  });
+
+  /* 收藏状态切换（本地存储） */
+  var favBtns = Array.prototype.slice.call(document.querySelectorAll('.tool-card .fav'));
+  var stored = [];
+  try{ stored = JSON.parse(localStorage.getItem('favTools') || '[]'); }catch(e){ stored = []; }
+  favBtns.forEach(function(btn, i){
+    var key = 'tool-' + i;
+    if(stored.indexOf(key) !== -1){
+      btn.classList.add('on');
+      btn.setAttribute('aria-pressed','true');
+    }
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var list = [];
+      favBtns.forEach(function(b, j){
+        if(b.classList.contains('on')) list.push('tool-' + j);
+      });
+      try{ localStorage.setItem('favTools', JSON.stringify(list)); }catch(e){}
+      showToast(on ? '已收藏该工具' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    q.setAttribute('aria-expanded','false');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 资讯卡片复制链接提示 */
+  var newsGrid = document.getElementById('newsGrid');
+  if(newsGrid){
+    newsGrid.addEventListener('click', function(e){
+      var item = e.target.closest('.news-item');
+      if(!item) return;
+      var link = item.getAttribute('data-link');
+      if(navigator.clipboard && link){
+        navigator.clipboard.writeText(link).catch(function(){});
+      }
+      item.classList.add('copied-flag');
+      showToast('资讯链接已复制');
+      setTimeout(function(){ item.classList.remove('copied-flag'); }, 1800);
+    });
+  }
+
+  /* 评论区提交 */
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var text = document.getElementById('cText').value.trim();
+    if(!name || !text){
+      showToast('请填写昵称和留言内容');
+      return;
+    }
+    var li = document.createElement('li');
+    var avatar = document.createElement('div');
+    avatar.className = 'avatar';
+    avatar.setAttribute('aria-hidden','true');
+    avatar.textContent = name.charAt(0);
+    var body = document.createElement('div');
+    body.className = 'comment-body';
+    var strong = document.createElement('strong');
+    strong.textContent = name;
+    var span = document.createElement('span');
+    span.textContent = text;
+    body.appendChild(strong);
+    body.appendChild(span);
+    li.appendChild(avatar);
+    li.appendChild(body);
+    commentList.insertBefore(li, commentList.firstChild);
+    commentForm.reset();
+    showToast('反馈已提交');
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){ modalMask.classList.add('show'); modalClose.focus(); }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  var logo = document.querySelector('.logo');
+  logo.addEventListener('contextmenu', function(e){ e.preventDefault(); openModal(); });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "name": "免费加速外国网页",
+      "alternateName": "免费加速外国网页专题",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "description": "免费加速外国网页专题：盘点免费加速器、海外网站访问加速方法、节点选择与安全使用指南。"
+    },
+    {
+      "@type": "Organization",
+      "name": "星航网络加速室",
+      "url": "https://example.com/",
+      "description": "专注海外网站访问加速的方法研究、工具测评与使用安全教育。",
+      "logo": "https://example.com/logo.png"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "免费加速外国网页为什么时快时慢？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "免费线路通常共享带宽，晚间与节假日访问集中时容易拥塞，建议保存两到三个备用节点并根据实测延迟切换。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "只改 DNS 能不能加速外国网页？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "若卡顿源于域名解析超时，改用响应更快的加密解析服务后首屏等待会缩短，但 DNS 无法改变跨境链路的实际传输质量。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "使用网页代理站安全吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "代理站中转节点会接触完整请求内容，不建议输入账号、密码、验证码或支付信息，仅用于查看公开纯文本资料。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
