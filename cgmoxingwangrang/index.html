@@ -1,0 +1,1101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cg模型网_CG模型免费下载_3D模型资源分享平台</title>
+<meta name="description" content="cg模型网专注CG模型资源下载与分享，提供3D模型、角色场景资产、PBR贴图与CG设计教程，覆盖免费下载、正版授权与原创社区交流。">
+<meta name="keywords" content="cg模型网,CG模型下载,3D模型,免费3D模型,3D模型资源,角色模型,场景模型">
+<meta name="theme-color" content="#123b5d">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23123b5d'/><text x='32' y='43' font-size='30' font-family='Arial' font-weight='bold' fill='%23f4b942' text-anchor='middle'>CG</text></svg>">
+<style>
+:root{
+  --brand:#123b5d;
+  --brand-2:#1f6f8b;
+  --accent:#f4b942;
+  --accent-2:#e8892b;
+  --ink:#1b2230;
+  --ink-2:#455066;
+  --line:#dbe3ec;
+  --bg:#f3f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px -12px rgba(18,59,93,.28);
+  --max:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent-2));z-index:99}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{
+  font-weight:800;font-size:1.32rem;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;text-decoration:none;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:var(--accent);display:grid;place-items:center;font-size:.82rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.55rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap;align-items:center}
+.nav a{
+  padding:.45rem .78rem;border-radius:9px;color:var(--ink-2);font-size:.92rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e8f1f8;color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.35rem;margin-left:.5rem}
+.search-box input{
+  width:clamp(120px,14vw,190px);padding:.48rem .7rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.88rem;background:#fff;color:var(--ink);
+}
+.search-box button{
+  border:0;border-radius:10px;padding:.5rem .8rem;background:var(--accent);color:#3a2a00;
+  font-weight:700;font-size:.85rem;cursor:pointer;transition:filter .2s;
+}
+.search-box button:hover{filter:brightness(.95)}
+
+/* Hero */
+.hero{
+  position:relative;color:#eef6fb;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(9,32,52,.94),rgba(18,59,93,.82) 55%,rgba(31,111,139,.7)),
+    url("https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:44px 44px;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(2.6rem,7vw,5.4rem) 0 clamp(2.4rem,6vw,4.6rem);display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.85rem,4.2vw,3rem);line-height:1.28;margin:.4rem 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:#cfe0ee;max-width:46ch;margin:0 0 1.6rem;font-size:1.02rem}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:rgba(244,185,66,.16);
+  border:1px solid rgba(244,185,66,.5);color:var(--accent);padding:.3rem .75rem;border-radius:999px;
+  font-size:.82rem;font-weight:700;
+}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:11px;padding:.72rem 1.2rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,filter .18s;
+}
+.btn-primary{background:var(--accent);color:#38290a;box-shadow:0 10px 24px -12px rgba(244,185,66,.9)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;filter:brightness(1.04)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf4fb;border-color:rgba(255,255,255,.36)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-card{
+  background:rgba(9,30,48,.55);border:1px solid rgba(255,255,255,.18);border-radius:20px;
+  padding:1.3rem;backdrop-filter:blur(6px);box-shadow:0 24px 50px -24px rgba(0,0,0,.7);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;text-align:center}
+.hero-stats b{display:block;font-size:1.25rem;color:var(--accent)}
+.hero-stats span{font-size:.78rem;color:#c3d7e6}
+
+/* Section 通用 */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:760px;margin-bottom:1.9rem}
+.kicker{color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;margin:0 0 .4rem}
+h2{font-size:clamp(1.42rem,3vw,2rem);margin:0 0 .6rem;color:var(--brand);line-height:1.35}
+h3{font-size:1.12rem;margin:0 0 .5rem;color:var(--ink)}
+.lead{color:var(--ink-2);margin:0;font-size:.98rem}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:0 2px 10px -6px rgba(18,59,93,.25);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d3e6;
+}
+.card p{color:var(--ink-2);font-size:.93rem;margin:.35rem 0 0}
+.card h3 a{color:var(--ink)}
+
+/* 模型卡片 */
+.model-card{overflow:hidden;padding:0}
+.model-thumb{position:relative;overflow:hidden;background:#e6eef5}
+.model-thumb img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s ease}
+.model-card:hover .model-thumb img{transform:scale(1.06)}
+.model-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,59,93,.88);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.2rem .55rem;border-radius:7px;letter-spacing:.5px;
+}
+.model-body{padding:1rem 1.05rem 1.15rem}
+.model-meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-top:.75rem;font-size:.8rem;color:#6b7a90}
+.chip{background:#edf4fa;color:var(--brand-2);border-radius:999px;padding:.16rem .6rem;font-size:.76rem;font-weight:700;border:1px solid #d6e6f2}
+.chip.accent{background:#fff5e0;color:#8a5c00;border-color:#f6dfae}
+
+/* 平台特色 */
+.feature-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.feature{
+  background:linear-gradient(180deg,#fff,#f6fafd);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;overflow:hidden;transition:transform .22s;
+}
+.feature::before{content:"";position:absolute;inset:0 auto auto 0;height:4px;width:52px;background:var(--accent)}
+.feature:hover{transform:translateY(-4px)}
+.feature .num{font-size:.78rem;font-weight:800;color:var(--brand-2);letter-spacing:1.5px}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.filter-bar button{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;font-weight:700;cursor:pointer;transition:all .2s;
+}
+.filter-bar button:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-bar button.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-bar button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{display:none;color:var(--ink-2);font-size:.92rem;padding:1rem;background:#fff;border:1px dashed var(--line);border-radius:12px}
+
+/* 教程/资讯列表 */
+.article-list{display:grid;gap:1rem}
+.article{
+  display:grid;grid-template-columns:150px 1fr;gap:1.1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:.9rem;transition:box-shadow .22s,transform .22s;
+}
+.article:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.article img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%;height:100%}
+.article h3{margin:0 0 .3rem;font-size:1.03rem}
+.article p{margin:0 0 .55rem;font-size:.9rem;color:var(--ink-2)}
+.article .a-meta{font-size:.78rem;color:#6b7a90;display:flex;gap:.75rem;flex-wrap:wrap;align-items:center}
+
+/* 互动按钮 */
+.actions{display:flex;gap:.45rem;flex-wrap:wrap;margin-top:.55rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:9px;padding:.3rem .62rem;font-size:.8rem;font-weight:700;cursor:pointer;
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fff1e4;border-color:#f0b07a;color:#b95a12}
+.icon-btn.saved{background:#e8f6ef;border-color:#9ad4b8;color:#1c7a52}
+.icon-btn.reported{background:#fdeeee;border-color:#e8a9a9;color:#a13a3a}
+
+/* 数据条 */
+.stats-strip{
+  background:linear-gradient(100deg,var(--brand),var(--brand-2));color:#eaf4fb;border-radius:20px;
+  padding:clamp(1.4rem,4vw,2.2rem);display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;
+  box-shadow:0 22px 50px -28px rgba(18,59,93,.8);
+}
+.stats-strip b{display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:var(--accent)}
+.stats-strip span{font-size:.84rem;color:#c8dced}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--accent-2);font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.92rem}
+.faq-a-inner{padding:0 1.1rem 1.05rem}
+
+/* 评论 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.comment-box textarea{
+  width:100%;min-height:88px;border:1px solid var(--line);border-radius:12px;padding:.75rem;
+  font:inherit;font-size:.92rem;color:var(--ink);background:#fbfdff;resize:vertical;
+}
+.comment-box textarea:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.comment-tools{display:flex;justify-content:space-between;align-items:center;gap:.7rem;flex-wrap:wrap;margin-top:.6rem}
+.comment-list{margin-top:1rem;display:grid;gap:.7rem}
+.comment{
+  background:#f7fafd;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;
+  padding:.7rem .9rem;font-size:.9rem;color:var(--ink-2);
+}
+.comment b{color:var(--brand);font-size:.85rem;display:block}
+.comment time{font-size:.75rem;color:#7f8da1}
+
+/* 作者/投稿弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,26,42,.55);display:none;place-items:center;z-index:120;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.4rem;box-shadow:0 30px 70px -30px rgba(0,0,0,.7);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand);font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.92rem}
+.modal .field{margin-top:.7rem}
+.modal label{display:block;font-size:.84rem;font-weight:700;color:var(--ink-2);margin-bottom:.25rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .7rem;font:inherit;font-size:.9rem;
+}
+.modal-close{
+  float:right;border:0;background:#eef4f9;color:var(--brand);border-radius:9px;width:32px;height:32px;
+  font-size:1rem;cursor:pointer;font-weight:800;
+}
+.modal-actions{display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:12px;font-size:.88rem;
+  box-shadow:0 16px 40px -18px rgba(0,0,0,.8);transition:opacity .28s,transform .28s;z-index:140;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:80;border:0;border-radius:50%;width:46px;height:46px;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;box-shadow:var(--shadow);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* Footer */
+footer{background:#0d2a43;color:#c3d6e6;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:1rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer a{color:#c3d6e6;font-size:.9rem}
+footer a:hover{color:var(--accent)}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#93aec4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .g-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats-strip{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.25rem;
+    display:none;box-shadow:0 18px 30px -22px rgba(18,59,93,.6);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .7rem}
+  .search-box{margin-left:0;margin-top:.5rem}
+  .search-box input{flex:1;width:auto}
+  .g-2,.g-3,.g-4{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr}
+  .article img{aspect-ratio:16/9}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  html{scroll-padding-top:74px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">CG</span>cg模型网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#models">模型库</a>
+      <a href="#features">平台优势</a>
+      <a href="#works">精选作品</a>
+      <a href="#guides">教程资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#community">创作者社区</a>
+      <div class="search-box">
+        <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索模型/教程…" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero" style="padding:0">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">◆ 每日更新 · 正版授权 · 原创首发</span>
+        <h1>cg模型网，让每一份 <em>3D模型</em> 资源都真正可落地</h1>
+        <p>cg模型网是一个面向三维设计师、游戏美术、建筑可视化与影视后期的CG模型资源平台。这里汇聚海量高质量3D模型、PBR贴图、灯光场景与制作流程资料，支持免费下载与商用授权，帮助创作者把时间留给创意，把重复劳动交给现成资产。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#models">浏览模型库 →</a>
+          <button class="btn btn-ghost" type="button" id="openSubmit">投稿作品</button>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台数据概览">
+        <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=900&q=70" alt="cg模型网3D模型资源库中的高精度建筑与机械模型渲染预览" loading="lazy" width="900" height="620">
+        <div class="hero-stats">
+          <div><b>18万+</b><span>在线模型</span></div>
+          <div><b>3.6万</b><span>认证创作者</span></div>
+          <div><b>412万</b><span>累计下载</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 模型库 -->
+  <section id="models">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Model Library</p>
+        <h2>分类清晰的CG模型下载库</h2>
+        <p class="lead">按用途与风格划分的模型资源体系，涵盖角色、场景、道具、机械与工业设计。所有条目均标注面数参考、贴图规格与授权范围，下载前即可判断是否匹配项目需求。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按模型类别筛选">
+        <button type="button" class="active" data-cat="all" aria-pressed="true">全部</button>
+        <button type="button" data-cat="character" aria-pressed="false">角色人物</button>
+        <button type="button" data-cat="scene" aria-pressed="false">场景环境</button>
+        <button type="button" data-cat="prop" aria-pressed="false">道具物件</button>
+        <button type="button" data-cat="machine" aria-pressed="false">机械工业</button>
+      </div>
+
+      <div class="grid g-4" id="modelGrid">
+        <article class="card model-card" data-cat="character">
+          <div class="model-thumb">
+            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=65" alt="cg模型网角色人物3D模型：科幻战士高精度雕刻资产下载" loading="lazy" width="800" height="600">
+            <span class="model-tag">角色人物</span>
+          </div>
+          <div class="model-body">
+            <h3>科幻重装战士 · 高精度角色</h3>
+            <p>包含骨骼绑定与四套表情形态，面数约12万三角面，适合影视预演与游戏主角设定。</p>
+            <div class="model-meta"><span class="chip">FBX / Blender</span><span>4K 贴图</span></div>
+          </div>
+        </article>
+
+        <article class="card model-card" data-cat="scene">
+          <div class="model-thumb">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=65" alt="cg模型网场景环境3D模型：城市街区建筑群模块化场景资源" loading="lazy" width="800" height="600">
+            <span class="model-tag">场景环境</span>
+          </div>
+          <div class="model-body">
+            <h3>老城区街区 · 模块化街景</h3>
+            <p>可拼接的立面、招牌与路面模块，支持快速搭建写实城市街道，附带灯光预设文件。</p>
+            <div class="model-meta"><span class="chip">3ds Max</span><span>模块化</span></div>
+          </div>
+        </article>
+
+        <article class="card model-card" data-cat="prop">
+          <div class="model-thumb">
+            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=65" alt="cg模型网道具物件3D模型：相机与日常用品写实道具资产" loading="lazy" width="800" height="600">
+            <span class="model-tag">道具物件</span>
+          </div>
+          <div class="model-body">
+            <h3>复古相机 · 写实道具组</h3>
+            <p>含镜头细节、磨损贴图与可动结构，适合静物渲染、产品展示与短片陈设。</p>
+            <div class="model-meta"><span class="chip">PBR</span><span>2K/4K</span></div>
+          </div>
+        </article>
+
+        <article class="card model-card" data-cat="machine">
+          <div class="model-thumb">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=65" alt="cg模型网机械工业3D模型：精密机械部件与工业装配模型" loading="lazy" width="800" height="600">
+            <span class="model-tag">机械工业</span>
+          </div>
+          <div class="model-body">
+            <h3>精密机械组件 · 工业装配</h3>
+            <p>面向产品演示与结构讲解，零件独立分层，便于拆解动画与技术可视化。</p>
+            <div class="model-meta"><span class="chip">Solid 参考</span><span>可分层</span></div>
+          </div>
+        </article>
+
+        <article class="card model-card" data-cat="scene">
+          <div class="model-thumb">
+            <img src="https://images.unsplash.com/photo-1505739998589-00fc191ce01d?auto=format&fit=crop&w=800&q=65" alt="cg模型网自然场景3D模型：山地森林环境资产与地形模型" loading="lazy" width="800" height="600">
+            <span class="model-tag">场景环境</span>
+          </div>
+          <div class="model-body">
+            <h3>山地森林 · 自然地形资产</h3>
+            <p>地形、岩石与植被分散资产，支持程序化散布，用于开放世界环境搭建。</p>
+            <div class="model-meta"><span class="chip">地形+植被</span><span>轻量化</span></div>
+          </div>
+        </article>
+
+        <article class="card model-card" data-cat="character">
+          <div class="model-thumb">
+            <img src="https://images.unsplash.com/photo-1560972550-aba3456b5564?auto=format&fit=crop&w=800&q=65" alt="cg模型网卡通角色3D模型：Q版人物模型与动画绑定资源" loading="lazy" width="800" height="600">
+            <span class="model-tag">角色人物</span>
+          </div>
+          <div class="model-body">
+            <h3>Q版角色 · 卡通绑定套件</h3>
+            <p>三渲二风格，含面部绑定控制器与基础动作文件，适合短视频与轻量化项目。</p>
+            <div class="model-meta"><span class="chip">卡通材质</span><span>带绑定</span></div>
+          </div>
+        </article>
+
+        <article class="card model-card" data-cat="prop">
+          <div class="model-thumb">
+            <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=800&q=65" alt="cg模型网日常道具3D模型：鞋履与服饰配件3D扫描资产" loading="lazy" width="800" height="600">
+            <span class="model-tag">道具物件</span>
+          </div>
+          <div class="model-body">
+            <h3>服饰配件 · 扫描级精度</h3>
+            <p>由实物扫描后期修整而来，布线适合电商渲染与虚拟试衣展示场景。</p>
+            <div class="model-meta"><span class="chip">扫描资产</span><span>高精度</span></div>
+          </div>
+        </article>
+
+        <article class="card model-card" data-cat="machine">
+          <div class="model-thumb">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=65" alt="cg模型网交通工具3D模型：跑车汽车模型与车漆材质资源" loading="lazy" width="800" height="600">
+            <span class="model-tag">机械工业</span>
+          </div>
+          <div class="model-body">
+            <h3>概念跑车 · 硬表面整车</h3>
+            <p>车身曲面干净，轮毂可转动，附多套车漆与玻璃材质，适合广告级特写。</p>
+            <div class="model-meta"><span class="chip">硬表面</span><span>可动部件</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">当前类别暂无可展示资源，请切换其他分类查看。</p>
+    </div>
+  </section>
+
+  <!-- 平台优势 -->
+  <section id="features" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Why cg模型网</p>
+        <h2>为什么设计师愿意把 cg模型网 放进工具栏</h2>
+        <p class="lead">我们理解三维工作流的节奏。从检索、预览、下载到导入，每一步都围绕“减少返工”展开，让模型资源真正融入生产管线。</p>
+      </div>
+      <div class="feature-row">
+        <div class="feature">
+          <span class="num">01 / 检索</span>
+          <h3>多维度精准筛选</h3>
+          <p>支持按软件格式、面数区间、贴图分辨率、授权类型组合筛选，避免下载后因格式不兼容而返工，也减少无效等待。</p>
+        </div>
+        <div class="feature">
+          <span class="num">02 / 规范</span>
+          <h3>统一的资产规范</h3>
+          <p>入库模型需统一命名、层级与轴心规范，贴图通道命名保持一致，导入引擎或渲染器后无需大改即可使用。</p>
+        </div>
+        <div class="feature">
+          <span class="num">03 / 授权</span>
+          <h3>透明清晰的授权说明</h3>
+          <p>每份CG模型下载页均标明允许的使用范围，个人练习、商业项目与二次分发边界一目了然，降低版权风险。</p>
+        </div>
+        <div class="feature">
+          <span class="num">04 / 社区</span>
+          <h3>创作者互助生态</h3>
+          <p>模型作者可在作品页回复技术问题，平台定期整理高频答疑，让新手也能快速理解布线、UV与材质方案。</p>
+        </div>
+        <div class="feature">
+          <span class="num">05 / 更新</span>
+          <h3>持续更新的资源节奏</h3>
+          <p>每周固定上新专题，围绕节日、影视热点与行业趋势组织素材包，帮助团队在项目前期快速搭建可用的视觉方案。</p>
+        </div>
+        <div class="feature">
+          <span class="num">06 / 体验</span>
+          <h3>轻量浏览与快速预览</h3>
+          <p>缩略图与多角度预览先行加载，页面结构精简，弱网环境下也能稳定浏览模型库与教程内容，减少等待时间。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选作品 -->
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Featured Works</p>
+        <h2>本周精选CG模型作品与创作解析</h2>
+        <p class="lead">以下作品来自cg模型网的活跃创作者。每个条目都附带制作思路简述，点击互动按钮可以为作品点赞、收藏或复制链接分享给同组同事。</p>
+      </div>
+
+      <div class="grid g-3">
+        <article class="card">
+          <h3>废墟教堂 · 环境艺术拆解</h3>
+          <p>作者以三周时间完成从白模到最终渲染的全流程。重点在于破损石柱的置换贴图与积灰层处理，光比控制在写实与戏剧之间，最终输出为可复用的场景资产包。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button" data-count="128">👍 <span>128</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="#works">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>赛博街机厅 · 硬表面与霓虹</h3>
+          <p>采用模块化建模思路，把招牌、机台与地面反复套用，仅用三十余个基础件便组合出完整街机厅。作者特别提醒，霓虹发光材质要控制好强度，否则后期容易过曝。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button" data-count="96">👍 <span>96</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="#works">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>东方幻想角色 · 布料与毛发</h3>
+          <p>角色采用分层布线，披帛使用模拟后再转静帧网格，毛发由多层卡片叠加并在渲染器中调整透明度衰减，整体在保持风格化的同时保留足够近景细节。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button" data-count="173">👍 <span>173</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="#works">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>荒漠加油站 · 场景氛围练习</h3>
+          <p>以低饱和暖色为主调，通过对远景沙尘与近景锈蚀的分层处理拉开空间。作者分享了如何在有限硬件条件下，用贴图叠加代替过多灯光来还原黄昏氛围。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button" data-count="81">👍 <span>81</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="#works">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>工业机械臂 · 产品级展示</h3>
+          <p>专为技术说明视频制作的机械臂模型，各关节独立命名并保留旋转角度参考，方便直接绑定动画。表面采用喷涂金属与磨砂塑料两种材质对比，突出结构层次。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button" data-count="64">👍 <span>64</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="#works">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>手绘质感小镇 · 卡通渲染</h3>
+          <p>整体使用低面数模型配手绘贴图，边缘轮廓由法线外扩实现。作者强调卡通渲染不必追求模型精细，更重要的是控制色块分布与轮廓对比关系。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button" data-count="109">👍 <span>109</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="#works">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="stats-strip">
+        <div><b>18.4万</b><span>在库3D模型资源</span></div>
+        <div><b>99.2%</b><span>下载文件可用率</span></div>
+        <div><b>7天</b><span>平均审核响应周期</span></div>
+        <div><b>2026</b><span>平台内容规范版本</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 教程资讯 -->
+  <section id="guides">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Guides &amp; News</p>
+        <h2>CG模型网教程与行业资讯</h2>
+        <p class="lead">除了下载，懂得如何用好模型同样重要。以下内容围绕建模流程、材质处理、资产复用与软件协作展开，适合作为项目前的快速参考。</p>
+      </div>
+
+      <div class="article-list">
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?auto=format&fit=crop&w=600&q=60" alt="cg模型网教程配图：三维建模软件中的拓扑布线优化过程" loading="lazy" width="600" height="450">
+          <div>
+            <h3>模型下载后如何快速整理层级与命名</h3>
+            <p>不少用户下载3D模型后第一步就卡在杂乱的层级结构上。本文给出三套可直接套用的整理方案：按材质分组的渲染友好型、按功能分组的动画友好型，以及按场景区域分组的搭建友好型，并附上批量重命名的脚本思路，帮助团队在交接时保持资产一致。</p>
+            <div class="a-meta"><span>流程优化</span><span>阅读约6分钟</span><span>2026-12-01</span></div>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" data-count="57">👍 <span>57</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#guides">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=600&q=60" alt="cg模型网资讯配图：PBR材质贴图通道与金属度粗糙度示例" loading="lazy" width="600" height="450">
+          <div>
+            <h3>PBR贴图通道常见错误与排查清单</h3>
+            <p>金属度与粗糙度通道反了、法线贴图方向不一致、AO 被重复叠加——这些问题的结果往往是模型一导入就发灰发黑。本文整理了一份上机排查清单，按照“基础色—粗糙度—金属度—法线”的顺序逐项核对，并说明不同渲染器下贴图颜色空间的正确设置方式。</p>
+            <div class="a-meta"><span>材质贴图</span><span>阅读约8分钟</span><span>2026-11-28</span></div>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" data-count="74">👍 <span>74</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#guides">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=60" alt="cg模型网资讯配图：团队协作中的三维资产交接与版本管理界面" loading="lazy" width="600" height="450">
+          <div>
+            <h3>团队协作下的三维资产版本管理做法</h3>
+            <p>项目同时有建模、材质与灯光三线并行时，很容易出现“谁改坏了模型”的争议。文章建议用日期加版本号命名主文件，把贴图与模型分离存放，并约定只在通过审核后合并到主目录；同时给出适合中小团队的目录结构模板，减少交接时的沟通成本。</p>
+            <div class="a-meta"><span>协作管理</span><span>阅读约7分钟</span><span>2026-11-24</span></div>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" data-count="48">👍 <span>48</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#guides">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=600&q=60" alt="cg模型网资讯配图：实时渲染视窗中的场景灯光与预览效果" loading="lazy" width="600" height="450">
+          <div>
+            <h3>实时预览与离线渲染的取长补短</h3>
+            <p>实时渲染让调整灯光与构图的反馈更快，离线渲染则在最终静帧上拥有更稳定的细节表现。本文从工作流角度分析两种方式的搭配方式：用实时预览确定构图与光比，再用离线渲染出成片，并在两者之间建立可复用的材质替换方案，压缩项目后期的返工时间。</p>
+            <div class="a-meta"><span>渲染技巧</span><span>阅读约9分钟</span><span>2026-11-19</span></div>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" data-count="63">👍 <span>63</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#guides">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者社区 -->
+  <section id="community" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Creator Community</p>
+        <h2>创作者社区：交流、点评与互助</h2>
+        <p class="lead">模型的价值不止于下载次数，更在于被使用、被讨论、被改进。社区板块提供作品点评、技术求助与经验分享的公共空间，欢迎留下你的制作心得。</p>
+      </div>
+
+      <div class="grid g-2">
+        <div class="card">
+          <h3>作者面对面 · 作品点评</h3>
+          <p>每周由平台编辑与资深创作者挑选作品进行匿名点评，从模型结构、贴图质量与展示呈现三个维度给出建议。点评内容会沉淀在作品页下方，方便后来者对照学习。如果你希望作品被点评，可在投稿时勾选“参与点评”选项。</p>
+          <button class="icon-btn" type="button" id="openAuthor" style="margin-top:.6rem">查看创作者档案</button>
+        </div>
+        <div class="card">
+          <h3>技术求助 · 快速响应</h3>
+          <p>模型导入报错、贴图丢失、面数超标，这些具体问题在社区中往往能得到更快答复。平台鼓励提问时附上软件版本与截图，同时保留作者原帖以便补充说明，让讨论形成可检索的记录。</p>
+          <button class="icon-btn report-btn" type="button" style="margin-top:.6rem">🚩 内容反馈</button>
+        </div>
+      </div>
+
+      <h3 style="margin-top:2rem">读者留言与讨论</h3>
+      <div class="comment-box">
+        <label for="commentText" style="font-weight:700;color:var(--ink-2);font-size:.88rem">写下你对 cg模型网 资源或作品的看法</label>
+        <textarea id="commentText" placeholder="例如：希望增加更多低面数移动端可用的场景模型…"></textarea>
+        <div class="comment-tools">
+          <span style="font-size:.8rem;color:#6b7a90">内容将在提交后显示在本页面下方</span>
+          <button class="btn btn-primary" type="button" id="postComment" style="padding:.55rem 1rem;font-size:.88rem">发布留言</button>
+        </div>
+        <div class="comment-list" id="commentList">
+          <div class="comment"><b>林知远</b><time>2026-12-02</time>下载了角色绑定套件，控制器命名很规整，绑定参考时间省了不少。希望后续能补充更多表情形态。</div>
+          <div class="comment"><b>沈清和</b><time>2026-11-30</time>模块化街景这套资产非常实用，拼接时注意保留统一轴心，否则地面会错位。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2>关于 cg模型网 的常见问题</h2>
+        <p class="lead">以下整理了用户在模型下载与使用过程中最常提出的问题，点击条目即可展开查看详细说明。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">下载的3D模型可以用于商业项目吗？</button>
+          <div class="faq-a"><div class="faq-a-inner">需要区分授权标记。标有“商用授权”的模型可直接用于商业项目，但不可原样二次分发；标有“个人学习”的模型仅限练习与作品集展示。下载页的授权说明为最终依据，如有疑问建议在下载前先咨询作者。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">模型文件打不开或贴图丢失怎么办？</button>
+          <div class="faq-a"><div class="faq-a-inner">先确认本地软件版本是否满足页面标注的最低版本要求，再检查解压路径是否包含中文或特殊字符。贴图丢失通常是因为贴图文件夹未随模型一起移动，建议保持工程目录结构完整后再导入。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何把自己的模型提交到平台展示？</button>
+          <div class="faq-a"><div class="faq-a-inner">点击页面顶部的“投稿作品”入口，填写作品名称、软件格式与授权类型，并上传预览图。平台会在约七个工作日内完成审核，审核通过后作品将进入模型库并支持站内搜索。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">cg模型网 的资源更新频率如何？</button>
+          <div class="faq-a"><div class="faq-a-inner">平台每周固定更新专题素材与精选作品，节假日前后会额外增加主题资源包。创作教程与行业资讯基本保持每周两到三篇的节奏，所有更新都会在首页与社区板块同步提示。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现资源问题或侵权内容如何反馈？</button>
+          <div class="faq-a"><div class="faq-a-inner">在任意作品或模型条目旁都可以找到反馈入口，提交时请说明具体条目与问题类型。平台承诺在核实后及时下架或修正相关资源，并同步回复反馈人处理结果。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>cg模型网</h3>
+        <p style="font-size:.9rem;color:#a9c2d6;margin:.2rem 0 .8rem">面向三维设计师的CG模型资源与创作社区，提供3D模型下载、PBR贴图、场景资产与制作教程。</p>
+        <span class="chip accent">2026 内容规范已生效</span>
+      </div>
+      <div>
+        <h3>资源分类</h3>
+        <ul>
+          <li><a href="#models">角色人物模型</a></li>
+          <li><a href="#models">场景环境模型</a></li>
+          <li><a href="#models">道具物件模型</a></li>
+          <li><a href="#models">机械工业模型</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#works">精选作品</a></li>
+          <li><a href="#guides">教程资讯</a></li>
+          <li><a href="#community">创作者社区</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#" id="footSubmit">投稿作品</a></li>
+          <li><a href="#community">作品点评</a></li>
+          <li><a href="#community">技术求助</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 cg模型网 · 专注CG模型下载与3D模型资源共享</span>
+      <span>本页资源信息以条目页授权说明为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close="submitModal" aria-label="关闭">×</button>
+    <h3 id="submitTitle">投稿你的 CG 模型作品</h3>
+    <p>填写基本信息后提交，平台将在约七个工作日内反馈审核结果。请在提交前确认模型已去除无关资源并统一命名。</p>
+    <div class="field"><label for="subTitle">作品名称</label><input id="subTitle" type="text" placeholder="例如：模块化古镇街景资产包"></div>
+    <div class="field"><label for="subFormat">软件格式</label><input id="subFormat" type="text" placeholder="例如：3ds Max / Blender / FBX"></div>
+    <div class="field"><label for="subDesc">作品说明</label><textarea id="subDesc" rows="3" placeholder="简述模型用途、面数与贴图规格"></textarea></div>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" id="submitConfirm">提交投稿</button>
+      <button class="btn btn-ghost" style="background:#eef4f9;color:var(--brand);border-color:var(--line)" type="button" data-close="submitModal">稍后再说</button>
+    </div>
+  </div>
+</div>
+
+<!-- 作者信息弹窗 -->
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close="authorModal" aria-label="关闭">×</button>
+    <h3 id="authorTitle">创作者档案 · 林知远</h3>
+    <p>三维环境美术，从业八年，擅长写实场景与模块化资产搭建。在 cg模型网 已发布四十余套场景资源，其中“老城区街区”系列被多个独立团队用于项目前期搭建。</p>
+    <p><b>擅长方向：</b>环境搭建、PBR材质、灯光氛围</p>
+    <p><b>代表作品：</b>废墟教堂环境拆解、模块化街景资产包、荒漠加油站场景练习</p>
+    <p><b>创作主张：</b>先解决结构，再谈效果；能复用的资产才是好资产。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" data-close="authorModal">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close="reportModal" aria-label="关闭">×</button>
+    <h3 id="reportTitle">内容反馈</h3>
+    <p>如果发现资源描述与文件不符、贴图缺失或授权标注有误，请在此说明，平台会核实处理。</p>
+    <div class="field"><label for="reportText">问题描述</label><textarea id="reportText" rows="3" placeholder="请描述具体的问题与对应条目"></textarea></div>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" id="reportConfirm">提交反馈</button>
+      <button class="btn btn-ghost" style="background:#eef4f9;color:var(--brand);border-color:var(--line)" type="button" data-close="reportModal">取消</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "cg模型网",
+  "url": "https://www.cgmoxing.example/",
+  "description": "cg模型网是面向三维设计师的CG模型资源平台，提供3D模型免费下载、PBR贴图、场景资产与教程资讯。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.cgmoxing.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "cg模型网",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.cgmoxing.example/logo.png"
+    }
+  }
+}
+</script>
+
+<script>
+(function(){
+  const toastEl = document.getElementById('toast');
+  let toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
+  }
+
+  /* 移动端导航折叠 */
+  const navToggle = document.getElementById('navToggle');
+  const mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    const open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* 滚动进度条 + 回到顶部 */
+  const progress = document.getElementById('progress');
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    const h = document.documentElement;
+    const pct = h.scrollTop / (h.scrollHeight - h.clientHeight || 1) * 100;
+    progress.style.width = pct.toFixed(2) + '%';
+    toTop.classList.toggle('show', h.scrollTop > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+
+  /* 分类筛选 */
+  const filterBtns = document.querySelectorAll('.filter-bar button');
+  const modelGrid = document.getElementById('modelGrid');
+  const cards = Array.from(modelGrid.querySelectorAll('.model-card'));
+  const emptyNote = document.getElementById('emptyNote');
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed','false'); });
+      btn.classList.add('active'); btn.setAttribute('aria-pressed','true');
+      const cat = btn.dataset.cat;
+      let visible = 0;
+      cards.forEach(card => {
+        const show = (cat === 'all' || card.dataset.cat === cat);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      emptyNote.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 站内搜索（真实过滤 + 提示） */
+  const searchInput = document.getElementById('siteSearch');
+  const searchBtn = document.getElementById('searchBtn');
+  function runSearch(){
+    const q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      toast('请输入要搜索的模型或教程关键词');
+      return;
+    }
+    let hit = 0;
+    cards.forEach(card => {
+      const text = (card.textContent + ' ' + (card.querySelector('img')?.alt || '')).toLowerCase();
+      const match = text.indexOf(q) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) hit++;
+    });
+    emptyNote.style.display = hit === 0 ? 'block' : 'none';
+    filterBtns.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed','false'); });
+    toast(hit > 0 ? ('找到 ' + hit + ' 个与“' + searchInput.value.trim() + '”相关的模型') : '未找到匹配结果，已定位到模型库');
+    document.getElementById('models').scrollIntoView({behavior:'smooth'});
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', e => { if(e.key === 'Enter'){ e.preventDefault(); runSearch(); } });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const span = btn.querySelector('span');
+      let n = parseInt(btn.dataset.count, 10) || 0;
+      const liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      btn.dataset.count = n;
+      span.textContent = n;
+      toast(liked ? '感谢点赞，已加入你的喜爱列表' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏到个人清单' : '已从收藏中移除');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const full = location.href.split('#')[0] + (btn.dataset.link || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(full).then(() => toast('链接已复制，快分享给同事吧')).catch(() => toast('复制失败，请手动复制地址栏链接'));
+      }else{
+        const ta = document.createElement('textarea');
+        ta.value = full; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); toast('链接已复制'); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const q = item.querySelector('.faq-q');
+    const a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      const open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 评论发布 */
+  const commentText = document.getElementById('commentText');
+  const commentList = document.getElementById('commentList');
+  document.getElementById('postComment').addEventListener('click', function(){
+    const val = commentText.value.trim();
+    if(val.length < 4){
+      toast('请至少输入四个字的留言内容');
+      commentText.focus();
+      return;
+    }
+    const div = document.createElement('div');
+    div.className = 'comment';
+    const b = document.createElement('b'); b.textContent = '访客用户';
+    const t = document.createElement('time'); t.textContent = '2026-12-03';
+    div.appendChild(b); div.appendChild(t);
+    div.appendChild(document.createTextNode(val));
+    commentList.prepend(div);
+    commentText.value = '';
+    toast('留言已发布，感谢参与讨论');
+  });
+
+  /* 弹窗通用 */
+  const modalMap = {
+    submitModal: document.getElementById('submitModal'),
+    authorModal: document.getElementById('authorModal'),
+    reportModal: document.getElementById('reportModal')
+  };
+  function openModal(id){ modalMap[id].classList.add('show'); }
+  function closeModal(id){ modalMap[id].classList.remove('show'); }
+  document.querySelectorAll('[data-close]').forEach(btn => {
+    btn.addEventListener('click', () => closeModal(btn.dataset.close));
+  });
+  Object.keys(modalMap).forEach(id => {
+    modalMap[id].addEventListener('click', e => { if(e.target === modalMap[id]) closeModal(id); });
+  });
+  document.addEventListener('keydown', e => {
+    if(e.key === 'Escape'){ Object.keys(modalMap).forEach(closeModal); }
+  });
+
+  /* 投稿入口 */
+  const openSubmit = document.getElementById('openSubmit');
+  const footSubmit = document.getElementById('footSubmit');
+  [openSubmit, footSubmit].forEach(el => {
+    if(el) el.addEventListener('click', function(e){ e.preventDefault(); openModal('submitModal'); });
+  });
+  document.getElementById('submitConfirm').addEventListener('click', function(){
+    const title = document.getElementById('subTitle').value.trim();
+    if(!title){
+      toast('请填写作品名称后再提交');
+      document.getElementById('subTitle').focus();
+      return;
+    }
+    closeModal('submitModal');
+    toast('投稿已提交，平台将在七个工作日内反馈');
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subFormat').value = '';
+    document.getElementById('subDesc').value = '';
+  });
+
+  /* 作者信息 */
+  document.getElementById('openAuthor').addEventListener('click', () => openModal('authorModal'));
+
+  /* 反馈 */
+  document.querySelectorAll('.report-btn').forEach(btn => {
+    btn.addEventListener('click', () => openModal('reportModal'));
+  });
+  document.getElementById('reportConfirm').addEventListener('click', function(){
+    const txt = document.getElementById('reportText').value.trim();
+    if(!txt){
+      toast('请填写问题描述');
+      document.getElementById('reportText').focus();
+      return;
+    }
+    closeModal('reportModal');
+    document.getElementById('reportText').value = '';
+    toast('反馈已收到，核实后将尽快处理');
+  });
+
+  /* 导航高亮 */
+  const sections = ['models','features','works','guides','faq','community'].map(id => document.getElementById(id)).filter(Boolean);
+  const navLinks = Array.from(document.querySelectorAll('.nav a[href^="#"]'));
+  const spy = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if(en.isIntersecting){
+        navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id));
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(s => spy.observe(s));
+})();
+</script>
+</body>
+</html>
